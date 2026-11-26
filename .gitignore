@@ -1,0 +1,29 @@
+# .NET build output
+[Bb]in/
+[Oo]bj/
+*.pdb
+*.binlog
+[Tt]est[Rr]esult*/
+
+# IDE and user-specific files
+.vs/
+.vscode/
+*.user
+*.suo
+*.DotSettings.user
+_ReSharper*/
+
+# Logs, temp files and secrets
+*.log
+*.tmp
+*~
+*.env
+
+# Game and third-party binaries (never commit these)
+*.dll
+src/References/
+ffmpeg/
+
+# Local notes
+CONTEXT.md
+DEBLOAT.md
